@@ -34,4 +34,15 @@ I'm a **full-stack WordPress developer** who builds and runs complete websites: 
 | 📚 [**Sanskrit Dharavahini**](https://sanskritdharavahini.com) | Education and culture site: custom theme, plugins, user authentication and APIs |
 
 
+## 🏠 Remote work setup
+
+**Remote work is my first priority.** I work full-time from my own fully equipped office, so I'm ready to start without any setup delays.
+
+| | My setup |
+| :-: | --- |
+| 🏢 | Own dedicated work office, set up for full-time remote work |
+| 💻 | Multiple systems running different operating systems |
+| 🖥️ | 27-inch LED monitor for a large, comfortable workspace |
+| 🌐 | Own reliable network setup for stable calls and deployments |
+
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B9A96,100:1A345E&height=110&section=footer" width="100%" alt="footer"/></p>

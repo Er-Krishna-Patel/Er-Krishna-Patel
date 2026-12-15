@@ -33,8 +33,5 @@ I'm a **full-stack WordPress developer** who builds and runs complete websites: 
 | 📈 [**Buyside Digest**](https://www.buysidedigest.com) | Research platform for investors: full WordPress backend and front end, custom theme, plugins and API integrations |
 | 📚 [**Sanskrit Dharavahini**](https://sanskritdharavahini.com) | Education and culture site: custom theme, plugins, user authentication and APIs |
 
-## 📊 GitHub activity
-
-<p align="center"><img height="170" src="https://streak-stats.demolab.com?user=Er-Krishna-Patel&hide_border=true&background=0d1117&ring=1B9A96&fire=1B9A96&currStreakLabel=1B9A96&sideNums=c9d1d9&currStreakNum=c9d1d9&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak"/></p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B9A96,100:1A345E&height=110&section=footer" width="100%" alt="footer"/></p>
